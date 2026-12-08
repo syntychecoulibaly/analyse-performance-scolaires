@@ -48,7 +48,7 @@ Projet réalisé dans le cadre de mon apprentissage de l'analyse de données et 
 
 ### Étudiants en difficulté
 
-![Étudiants en difficulté](Capture%20d%27%C3%A9cran%202026-12-08%20210700.png)
+![Étudiants en difficulté](./etudiants_difficultés.png)
 
 ### Réussite
 
