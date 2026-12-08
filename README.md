@@ -39,3 +39,18 @@ Le tableau de bord est organisé en trois pages :
 ## 👩‍💻 Auteur
 
 Projet réalisé dans le cadre de mon apprentissage de l'analyse de données et de la Business Intelligence.
+
+## 🖼️ Aperçu du tableau de bord
+
+### Vue générale
+
+![Vue générale](Capture%20d%27%C3%A9cran%202026-12-08%20210735.png)
+
+### Étudiants en difficulté
+
+![Étudiants en difficulté](Capture%20d%27%C3%A9cran%202026-12-08%20210700.png)
+
+### Réussite
+
+![Page réussite](Capture%20d%27%C3%A9cran%202026-12-08%20210648.png)
+
